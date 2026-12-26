@@ -88,7 +88,7 @@ namespace ConsoleApp3
                 else if (option == 4) { break; }
                 else { option = 0; }
             } while (option != 4);
-            Console.WriteLine("Thank You have a bad day....");
+            Console.WriteLine("Thank you for using the Banking System. Goodbye!");
         }
 
         public static void printOptions()
@@ -119,7 +119,7 @@ namespace ConsoleApp3
             double withdraw = double.Parse(Console.ReadLine());
             if(currentUser.balance < withdraw)
             {
-                Console.WriteLine("Insufficint balance ");
+                Console.WriteLine("Insufficient balance ");
             }
             else
             {
